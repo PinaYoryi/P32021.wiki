@@ -16,6 +16,6 @@ Placeholder para poner las pautas de escritura de código:
 - Ademas, dentro de cada uno se seguirá el formato:
 > variables <br>
 > métodos
-- Los comentarios tendrán un espacio después de //
+- Los comentarios tendrán un espacio después de // y comenzarán por mayúscula
 - Se usará el <summary> para explicar los métodos que se crea necesario dependiendo del método.
 
