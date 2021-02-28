@@ -1,3 +1,21 @@
-Welcome to the P32021 wiki!
+Placeholder para poner las pautas de escritura de código:
 
-Placeholder para poner las pautas de escritura de codigo:
+- Código en inglés, pero los comentarios en español.
+- Los métodos se escribirán en formato:
+> void metodo() { <br>
+>     Codigo del metodo<br>
+> }
+- Las variables privadas seguirán el formato: _nombreDeVariable
+- En el .h estarán los métodos get() y set() y nada más.
+- Los #include estarán preferiblemente en el .h.
+- Las constructoras harán uso de la secuencia de inicialización.
+- Las clases seguirán el formato:
+> public<br>
+> protected<br>
+> private
+- Ademas, dentro de cada uno se seguirá el formato:
+> variables <br>
+> métodos
+- Los comentarios tendrán un espacio después de //
+- Se usará el <summary> para explicar los métodos que se crea necesario dependiendo del método.
+
