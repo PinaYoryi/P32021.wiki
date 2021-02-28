@@ -5,6 +5,7 @@ Placeholder para poner las pautas de escritura de código:
 > void metodo() { <br>
 >     Codigo del metodo<br>
 > }
+<code>Codigo(){}</code>
 - Las variables privadas seguirán el formato: _nombreDeVariable
 - En el .h estarán los métodos get() y set() y nada más.
 - Los #include estarán preferiblemente en el .h.
