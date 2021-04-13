@@ -2,7 +2,7 @@
 
 https://drive.google.com/file/d/1zV0viBBMxYCqXBbTf3ktaWArTQD5mN6m/view?usp=sharing
 
-De momento dejo el link ahí, porque aquí habrá que organizarlo todo
+De momento dejo el link ahí, porque aquí habrá que organizarlo todo y si hay cambios se van a liar
 
 1. ESTRUCTURA DEL MOTOR	2
 2. ENTRADA/SALIDA	2
