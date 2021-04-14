@@ -1,22 +1,22 @@
-Placeholder para poner las pautas de escritura de código:
+Reglas de sintaxis de código:
 
 - Código en inglés, pero los comentarios en español.
 - Los métodos se escribirán en formato:
 > void metodo() { <br>
->     Codigo del metodo<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;Codigo del metodo<br>
 > }
 - Las variables privadas seguirán el formato: _nombreDeVariable
 - Las variables globales estarán en mayúsculas.
-- En el .h estarán los métodos get() y set() y nada más.
+- En el .h estarán implementados los métodos get() y set() y nada más.
 - Los #include estarán preferiblemente en el .cpp.
 - Las constructoras harán uso de la secuencia de inicialización.
 - Las clases seguirán el formato:
 > public<br>
 > protected<br>
 > private
-- Ademas, dentro de cada uno se seguirá el formato:
+- Además, dentro de cada uno se seguirá el formato:
 > variables <br>
 > métodos
-- Los comentarios tendrán un espacio después de // y comenzarán por mayúscula
-- Se usará el `<summary>` para explicar los métodos que se crea necesario dependiendo del método.
+- Los comentarios tendrán un espacio después de '//' y comenzarán por mayúscula
+- Se usará el '<summary>' para explicar los métodos que se crea necesario dependiendo del método.
 
