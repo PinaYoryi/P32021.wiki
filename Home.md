@@ -8,7 +8,7 @@ Placeholder para poner las pautas de escritura de código:
 - Las variables privadas seguirán el formato: _nombreDeVariable
 - Las variables globales estarán en mayúsculas.
 - En el .h estarán los métodos get() y set() y nada más.
-- Los #include estarán preferiblemente en el .h.
+- Los #include estarán preferiblemente en el .cpp.
 - Las constructoras harán uso de la secuencia de inicialización.
 - Las clases seguirán el formato:
 > public<br>
