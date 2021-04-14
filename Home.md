@@ -3,7 +3,7 @@ Reglas de sintaxis de código:
 - Código en inglés, pero los comentarios en español.
 - Los métodos se escribirán en formato:
 > void metodo() { <br>
-> &nbsp;&nbsp;&nbsp;&nbsp;Codigo del metodo<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;Código del método<br>
 > }
 - Las variables privadas seguirán el formato: _nombreDeVariable
 - Las variables globales estarán en mayúsculas.
@@ -18,5 +18,5 @@ Reglas de sintaxis de código:
 > variables <br>
 > métodos
 - Los comentarios tendrán un espacio después de '//' y comenzarán por mayúscula
-- Se usará el '<summary>' para explicar los métodos que se crea necesario dependiendo del método.
+- Se usará el `<summary>` para explicar los métodos que se crea necesario dependiendo del método.
 
