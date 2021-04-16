@@ -7,6 +7,7 @@ Manual de estilo de código:
 > }
 - Las variables privadas seguirán el formato: _nombreDeVariable
 - Las variables globales estarán en mayúsculas.
+- Los clases y las variables estáticas empezarán por mayúscula.
 - En el .h estarán implementados los métodos get() y set() y nada más.
 - Los #include estarán preferiblemente en el .cpp.
 - Las constructoras harán uso de la secuencia de inicialización.
