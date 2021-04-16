@@ -1,4 +1,4 @@
-Reglas de sintaxis de código:
+Manual de estilo de código:
 
 - Código en inglés, pero los comentarios en español.
 - Los métodos se escribirán en formato:
